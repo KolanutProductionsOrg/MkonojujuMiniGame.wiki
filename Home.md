@@ -1,6 +1,6 @@
 # Welcome to the MkonojujuMiniGame wiki!
 
-### Epics:
+### Epics and Associated Stories:
 
 - [ ] Create a procedural 2d Terrain that flows from left to right
   - [ ] Create Bounding Boxes and Collision Boxes for Terrain
