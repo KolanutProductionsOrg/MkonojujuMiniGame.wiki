@@ -1,5 +1,10 @@
 # Work BreakDown
 
+## Feedback
+
+Regions for levels: west Africa, central Africa, east Africa, North Africa, Southern Africa, African islands. 
+Level Locations: Capital Cities possibly more
+
 ### Epics and Associated Stories:
 
 - [ ] Create a procedural 2d Terrain that flows from left to right
@@ -14,6 +19,8 @@
   - [ ] Add +X Velocity and acceleration to Player Object
   - [ ] Ensure Player Object Bounding and Terrain Bounding boxes are interacting correctly
 - [ ] Create Start and End Sequences to Levels
+- [ ] Asheka Energy Bar for Abilities
+- [ ] Health Bar
 - [ ] Create Powder Objects
   - [ ] Grant Player Abilities for short Period by clicking on icon.
     - [ ] Agu: Speed (Tiger, leopard, cheetah)
@@ -28,4 +35,6 @@
     - [ ] Enew: Double Jump (Monkey)
     - [ ] Oke: Shrink and Run Fast (Rat)
     - [ ] Ebule: Ram with charge and big jump (Ram)
-  
+- [ ] Enemies and Hazards
+  - [ ] Certain Levels may result in being chased or chasing a target foe and effectively utilizing abilities to make it to the end alive or defeat the enemy before reaching the finish.
+
