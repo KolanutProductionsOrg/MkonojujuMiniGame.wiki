@@ -21,6 +21,20 @@ Level Locations: Capital Cities possibly more
   - [ ] Create Player Assets
     - [ ] Create Player Names
        - [ ] Dofi
+       - [ ] Obi
+       - [ ] John
+       - [ ] Temi
+       - [ ] Wiwul 
+       - [ ] Aya
+       - [ ] Nala
+       - [ ] Chike
+       - [ ] Dawitt
+       - [ ] Chimu
+       - [ ] Elida
+       - [ ] Imara
+       - [ ] Emmanuel
+       - [ ] Taiye
+       - [ ] Bakari
 - [ ] Create Start and End Sequences to Levels
 - [ ] Asheka Energy Bar for Abilities
 - [ ] Health Bar
